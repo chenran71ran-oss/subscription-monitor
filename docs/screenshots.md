@@ -1,6 +1,6 @@
 # 界面预览
 
-以下来自开源前 Demo 界面的本地模拟数据；v01 保留同样的布局，版本记录文案已更新。不是生产可用率或真实额度证明。
+以下截图由 `npm run test:ui` 使用 `tests/ui.cjs` 中的虚构订阅（Demo Alpha / Beta / Gamma / Delta、`example.invalid`）生成，不包含任何真实订阅、服务商名称或账号数据，也不是生产可用率或真实额度证明。
 
 ## 桌面 / 手机
 
